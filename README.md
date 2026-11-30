@@ -294,10 +294,9 @@ Hyprland autostart runs:
 
 This is typically provided by KDE/Plasma packages (you have `plasma-meta` installed). If you remove Plasma, install a polkit agent alternative.
 
-### 4) Hyprland plugins (hyprexpo)
+### 4) Hyprland plugin (Dynamic Cursors)
 
-These configs reference the `hyprexpo` plugin (see `hypr/configs/plugins.lua`) and start `hyprpm reload` on login.
-If the expo bind doesn’t work, install/enable the plugin via `hyprpm` (exact steps depend on your Hyprland version).
+The installer enables `dynamic-cursors` through `hyprpm`. Hyprland runs `hyprpm reload` on login and sets the cursor mode in `hypr/configs/plugins.lua`.
 
 ## Launching Hyprland
 

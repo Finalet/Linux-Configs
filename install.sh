@@ -113,12 +113,10 @@ OPTIONAL_PACKAGE_SUGGESTIONS=(
 OPTIONAL_PACKAGES=()
 
 HYPRPM_PLUGIN_SOURCES=(
-  https://github.com/sandwichfarm/hyprexpo
   https://github.com/virtcode/hypr-dynamic-cursors
 )
 
 HYPRPM_ENABLED_PLUGINS=(
-  hyprexpo
   dynamic-cursors
 )
 

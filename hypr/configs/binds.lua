@@ -47,7 +47,6 @@ end
 hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + R", hl.dsp.layout("togglesplit")) -- dwindle
-hl.bind(mainMod .. " + G", function() hl.plugin.hyprexpo.expo("toggle") end)
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
 hl.bind(hyper .. " + F", hl.dsp.window.fullscreen_state({ internal = 2, client = 0, action = "toggle" }))
 
